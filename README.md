@@ -1,2 +1,2 @@
 # website
-My own website at notbad3500.de
+My own website at www.notbad3500.de
